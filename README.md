@@ -3,16 +3,17 @@
 A console-based Hostel Management System written in **C**. It handles student registration, hostel seat applications, room and seat assignment, monthly fees and (simulated) payments. All records are stored permanently in files using C **file handling**, so data is still there after the program is closed and reopened.
 
 **Course:** Software Development Capstone Project
+
 **Department:** Software Engineering, Daffodil International University (DIU)
 
 ## Team
 
 | Name | Student ID | Contribution |
 |---|---|---|
-| Azmain Yamin Siam | ID_HERE | Admin module, core module (file handling, login, billing), shared header |
-| TEAMMATE_NAME | ID_HERE | Main menu, student module |
+| Azmain Yamin Siam | 253-35-428 | Admin module, core module (file handling, login, billing), shared header |
+| Md. Sahim Rana | ID_HERE | Main menu, student module |
 
-**Supervisor:** SUPERVISOR_NAME
+**Supervisor:** Md Shahadat Hossain
 
 ## Features
 
