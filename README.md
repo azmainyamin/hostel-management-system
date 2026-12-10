@@ -11,7 +11,7 @@ A console-based Hostel Management System written in **C**. It handles student re
 | Name | Student ID | Contribution |
 |---|---|---|
 | Azmain Yamin Siam | 253-35-428 | Admin module, core module (file handling, login, billing), shared header |
-| Md. Sahim Rana | ID_HERE | Main menu, student module |
+| Md Sahim Rana | 253-35-010 | Main menu, student module |
 
 **Supervisor:** Md Shahadat Hossain
 
