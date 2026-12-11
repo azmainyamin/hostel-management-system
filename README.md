@@ -109,5 +109,5 @@ Run it from a terminal (PowerShell or the VS Code terminal) so the window stays 
 
 For detailed project documentation, like the project report:
 
-**[View Project Documentation](https://github.com/azmainyamin/hostel-management-system/releases/tag/Documentations)**
+**[Project Documentation](https://github.com/azmainyamin/hostel-management-system/releases/tag/Documentations)**
 
