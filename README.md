@@ -102,3 +102,12 @@ Run it from a terminal (PowerShell or the VS Code terminal) so the window stays 
 - The admin credentials are fixed in the source code and cannot be changed from inside the program.
 - The password hash is suitable for a learning project, not for production use.
 - Windows-oriented console handling (`cls`, masked password input); the core logic also builds on Linux.
+
+---
+
+## 📚 Project Documentation
+
+For detailed project documentation, like the project report:
+
+**[View Project Documentation](https://github.com/azmainyamin/hostel-management-system/releases/tag/Documentations)**
+
